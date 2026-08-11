@@ -1,0 +1,248 @@
+@import "tailwindcss";
+
+@layer base {
+  :root {
+    --font-apple: -apple-system, BlinkMacSystemFont, "SF Pro Display", "SF Pro Text", "SF Pro", system-ui, -apple-system, sans-serif;
+    --font-script: 'Marck Script', cursive, sans-serif;
+    --font-serif: 'Playfair Display', Georgia, serif;
+  }
+  
+  html, body {
+    font-family: var(--font-apple);
+    background-color: #06110b;
+    color: #f7f5f0;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    overflow-x: hidden;
+  }
+}
+
+.font-script {
+  font-family: 'Marck Script', cursive, sans-serif;
+}
+
+.font-cinzel {
+  font-family: 'Cinzel Decorative', serif;
+}
+
+.font-calligraphy {
+  font-family: 'Great Vibes', 'Marck Script', cursive;
+}
+
+.font-garamond {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-serif-luxury {
+  font-family: 'Playfair Display', Georgia, serif;
+}
+
+.bg-paper-dark {
+  background-color: #05130a;
+  background-image: 
+    radial-gradient(ellipse 90% 65% at 50% -10%, rgba(32, 82, 53, 0.65) 0%, transparent 80%),
+    radial-gradient(circle at 15% 45%, rgba(197, 160, 89, 0.09) 0%, transparent 55%),
+    radial-gradient(circle at 85% 75%, rgba(8, 30, 19, 0.8) 0%, transparent 60%),
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='coarseSuedeGrain'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.45' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.08  0 0 0 0 0.22  0 0 0 0 0.14  0 0 0 0.12 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23coarseSuedeGrain)'/%3E%3C/svg%3E");
+}
+
+.bg-paper-card {
+  background-color: rgba(8, 20, 14, 0.95);
+  background-image: url("data:image/svg+xml,%3Csvg viewBox='0 0 200 200' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='coarseSuedeCard'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.5' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.12  0 0 0 0 0.24  0 0 0 0 0.18  0 0 0 0.08 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23coarseSuedeCard)'/%3E%3C/svg%3E");
+  backdrop-filter: blur(16px);
+}
+
+/* Champagne Gold & Luxury Accents */
+.text-gold-champagne {
+  color: #e2d1a6;
+}
+
+/* Suede Background with Soft Tactile Velvety Nap Shimmer */
+@keyframes suedeShimmerMove {
+  0% {
+    transform: translate3d(0, 0, 0) scale(1);
+  }
+  50% {
+    transform: translate3d(20px, -15px, 0) scale(1.02);
+  }
+  100% {
+    transform: translate3d(35px, 10px, 0) scale(1);
+  }
+}
+
+.bg-diagonal-stripes-animated {
+  position: absolute;
+  inset: -120px;
+  background-image: 
+    radial-gradient(circle at 30% 40%, rgba(42, 105, 68, 0.18) 0%, transparent 60%),
+    radial-gradient(circle at 70% 60%, rgba(197, 160, 89, 0.06) 0%, transparent 50%),
+    url("data:image/svg+xml,%3Csvg viewBox='0 0 300 300' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='suedeTactileTexture'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.42' numOctaves='4' stitchTiles='stitch'/%3E%3CfeColorMatrix type='matrix' values='0 0 0 0 0.08  0 0 0 0 0.25  0 0 0 0 0.16  0 0 0 0.14 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23suedeTactileTexture)'/%3E%3C/svg%3E");
+  background-size: auto, auto, 240px 240px;
+  animation: suedeShimmerMove 25s ease-in-out infinite alternate;
+  pointer-events: none;
+  opacity: 0.6;
+  will-change: transform;
+}
+
+.text-gold-muted {
+  color: #c5a059;
+}
+
+.bg-gold-champagne {
+  background-color: #d4af37;
+}
+
+.border-gold-subtle {
+  border-color: rgba(197, 160, 89, 0.25);
+}
+
+.border-gold-medium {
+  border-color: rgba(197, 160, 89, 0.4);
+}
+
+/* HIGH-END LUXURY EFFECTS & GOLD SHIMMER */
+.red-ribbon-strike {
+  position: relative;
+  display: inline-block;
+  color: #9aab9e;
+  font-weight: 500;
+}
+
+.red-ribbon-strike::after {
+  content: '';
+  position: absolute;
+  left: -3px;
+  right: -3px;
+  top: 48%;
+  height: 2px;
+  background: linear-gradient(90deg, #f87171 0%, #ef4444 50%, #dc2626 100%);
+  transform: rotate(-7deg);
+  box-shadow: 0 0 6px rgba(239, 68, 68, 0.85);
+  border-radius: 1px;
+}
+
+@keyframes luxuryGoldShimmer {
+  0% {
+    background-position: 0% 50%;
+  }
+  50% {
+    background-position: 100% 50%;
+  }
+  100% {
+    background-position: 0% 50%;
+  }
+}
+
+.gold-shimmer-text {
+  background: linear-gradient(
+    90deg,
+    #fdf0cd 0%,
+    #d4af37 25%,
+    #fff8e3 50%,
+    #e5be65 75%,
+    #fdf0cd 100%
+  );
+  background-size: 200% auto;
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  animation: luxuryGoldShimmer 12s ease-in-out infinite;
+}
+
+.gold-gradient-bg {
+  background: linear-gradient(135deg, #fdf0cd 0%, #d4af37 40%, #c5a059 70%, #8c6d2d 100%);
+}
+
+.gold-metallic-border {
+  border-image: linear-gradient(135deg, #fdf0cd, #d4af37, #785a21) 1;
+}
+
+.luxury-card-glow {
+  transition: all 0.5s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.luxury-card-glow:hover {
+  box-shadow: 0 15px 40px -10px rgba(0, 0, 0, 0.9), 0 0 30px rgba(212, 175, 55, 0.22);
+  border-color: rgba(226, 209, 166, 0.6);
+  transform: translateY(-3px);
+}
+
+.gold-halo-pulse {
+  box-shadow: 0 0 25px rgba(212, 175, 55, 0.35);
+}
+
+/* PERIODIC GOLD GLINT SWEEP FOR CARDS & BUTTONS */
+@keyframes periodicGlint {
+  0% {
+    transform: translateX(-150%) rotate(25deg);
+    opacity: 0;
+  }
+  15% {
+    opacity: 0.8;
+  }
+  30% {
+    transform: translateX(250%) rotate(25deg);
+    opacity: 0;
+  }
+  100% {
+    transform: translateX(250%) rotate(25deg);
+    opacity: 0;
+  }
+}
+
+.luxury-shimmer-effect {
+  position: relative;
+  overflow: hidden;
+}
+
+.luxury-shimmer-effect::before {
+  content: '';
+  position: absolute;
+  top: -100%;
+  left: -100%;
+  width: 300%;
+  height: 300%;
+  background: linear-gradient(
+    115deg,
+    transparent 0%,
+    rgba(253, 240, 205, 0) 40%,
+    rgba(253, 240, 205, 0.25) 49%,
+    rgba(212, 175, 55, 0.35) 50%,
+    rgba(253, 240, 205, 0.25) 51%,
+    rgba(253, 240, 205, 0) 60%,
+    transparent 100%
+  );
+  pointer-events: none;
+  animation: periodicGlint 10s ease-in-out infinite;
+}
+
+@keyframes goldGlintSparkle {
+  0%, 100% {
+    filter: drop-shadow(0 2px 8px rgba(212, 175, 55, 0.3));
+    opacity: 0.92;
+  }
+  50% {
+    filter: drop-shadow(0 2px 18px rgba(212, 175, 55, 0.55));
+    opacity: 1;
+  }
+}
+
+.gold-sparkle-pulse {
+  animation: goldGlintSparkle 9s ease-in-out infinite;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+::-webkit-scrollbar-track {
+  background: #08140e;
+}
+::-webkit-scrollbar-thumb {
+  background: #1b3528;
+  border-radius: 3px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #d4af37;
+}

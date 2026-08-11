@@ -1,0 +1,6 @@
+{
+  "name": "Хвойный Двор - Премиальные Ёлки & VIP Сервис",
+  "description": "Императорский салон живых датских пихт и премиальных елей Хвойный Двор. Традиции русского гостеприимства, авторский декор и бережная VIP-доставка.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
