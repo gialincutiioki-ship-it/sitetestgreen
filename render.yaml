@@ -1,7 +1,6 @@
 services:
-  - type: web
-    name: maison-khvoyny-dvor
-    env: static
+  - type: static
+    name: sitetestgreen
     buildCommand: npm run build
     staticPublishPath: ./dist
     routes:
