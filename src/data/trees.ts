@@ -3,7 +3,7 @@ import { ChristmasTree, SpecialProject, ServicePrices } from '../types';
 export const DEFAULT_SERVICE_PRICES: ServicePrices = {
   standPrice: 3500,        // Кованая подставка "Хвойный Двор" с водоемом
   garlandPrice: 8900,      // Профессиональная гирлянда Micro-LED (1000 огней)
-  designerDecorPrice: 18500, // Авторский декор под ключ от флориста
+  designerDecorPrice: 18500, // Авторский декор под ключ от декоратора
   installationPrice: 4500, // Бесшумная установка мастером
   januaryPickupPrice: 3900,// Эко-демонтаж и утилизация в январе
   removalBagPrice: 1200,   // Защитный хлопковый мешок для сбора иголок
@@ -171,7 +171,7 @@ export const CHRISTMAS_TREES: ChristmasTree[] = [
     rating: 5.0,
     fragranceRating: 4,
     needleDurabilityDays: 90,
-    description: 'Дерево высшего представительского уровня для двусветных парадных залов, особняков, атриумов и консульств. Поставляется с артельной бригадой мастеров и флористов.',
+    description: 'Дерево высшего представительского уровня для двусветных парадных залов, особняков, атриумов и консульств. Поставляется с артельной бригадой мастеров и декораторов.',
     characteristics: [
       'Высота от 5 до 8 метров с плотной равномерной кроной',
       'Монтаж спецбригадой с лазерной центровкой',

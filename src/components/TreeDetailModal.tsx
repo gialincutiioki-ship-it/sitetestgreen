@@ -172,7 +172,7 @@ export const TreeDetailModal: React.FC<TreeDetailModalProps> = ({
                 {[
                   { key: 'forgedStand', label: 'Кованая гидро-подставка «Хвойный Двор»', price: `+${servicePrices.standPrice.toLocaleString()} ₽` },
                   { key: 'warmLedLights', label: 'Профессиональная гирлянда Micro-LED (1000 огней + монтаж)', price: `+${servicePrices.garlandPrice.toLocaleString()} ₽` },
-                  { key: 'designerDecor', label: 'Авторский декор под ключ от флориста', price: `+${servicePrices.designerDecorPrice.toLocaleString()} ₽` },
+                  { key: 'designerDecor', label: 'Авторский декор под ключ от декоратора', price: `+${servicePrices.designerDecorPrice.toLocaleString()} ₽` },
                   { key: 'butlerInstallation', label: 'Бесшумный монтаж мастером по уровню', price: `+${servicePrices.installationPrice.toLocaleString()} ₽` },
                   { key: 'postHolidayPickup', label: 'Эко-демонтаж и утилизация в январе', price: `+${servicePrices.januaryPickupPrice.toLocaleString()} ₽` },
                   { key: 'removalBag', label: 'Защитный хлопковый мешок для чистого демонтажа', price: `+${servicePrices.removalBagPrice.toLocaleString()} ₽` }

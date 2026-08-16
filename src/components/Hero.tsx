@@ -4,9 +4,10 @@ import { RoyalAmbientBackground } from './RoyalAmbientBackground';
 
 interface HeroProps {
   onOpenDesignerConsultation: () => void;
+  onOpenOpeningModal?: () => void;
 }
 
-export const Hero: React.FC<HeroProps> = ({ onOpenDesignerConsultation }) => {
+export const Hero: React.FC<HeroProps> = ({ onOpenDesignerConsultation, onOpenOpeningModal }) => {
   return (
     <section className="relative min-h-[92vh] flex items-center justify-center bg-[#05130a] text-[#f7f5f0] overflow-hidden pt-32 sm:pt-40 pb-20 border-b border-[#c5a059]/20">
       {/* Imperial Ambient Background (Golden dust particles & deep emerald glow - No Video) */}
@@ -14,11 +15,21 @@ export const Hero: React.FC<HeroProps> = ({ onOpenDesignerConsultation }) => {
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center space-y-8">
         
-        {/* Top Champagne Gold Crest Pill */}
-        <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-gradient-to-r from-[#c5a059]/20 via-[#e2d1a6]/15 to-[#c5a059]/20 border border-[#c5a059]/40 text-[#e2d1a6] text-xs font-medium tracking-wide uppercase shadow-2xl backdrop-blur-md luxury-shimmer-effect">
-          <Sparkles className="w-4 h-4 text-[#c5a059] animate-pulse" />
-          <span>Закрытый Онлайн-Салон Королевских Пихт 2026</span>
-        </div>
+        {/* Top Champagne Gold Crest Pill / Opening Announcement */}
+        {onOpenOpeningModal ? (
+          <button
+            onClick={onOpenOpeningModal}
+            className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-gradient-to-r from-red-950/70 via-[#7f1d1d]/60 to-red-950/70 border border-red-500/50 hover:border-[#fdf0cd] text-[#fef08a] text-xs font-medium tracking-wide uppercase shadow-2xl backdrop-blur-md luxury-shimmer-effect hover:brightness-125 transition-all cursor-pointer"
+          >
+            <Sparkles className="w-4 h-4 text-[#fef08a] animate-pulse" />
+            <span>Открытие в Ноябре • Идет предзаказ со скидкой -20% (Таймер)</span>
+          </button>
+        ) : (
+          <div className="inline-flex items-center gap-2 px-5 py-2 rounded-full bg-gradient-to-r from-[#c5a059]/20 via-[#e2d1a6]/15 to-[#c5a059]/20 border border-[#c5a059]/40 text-[#e2d1a6] text-xs font-medium tracking-wide uppercase shadow-2xl backdrop-blur-md luxury-shimmer-effect">
+            <Sparkles className="w-4 h-4 text-[#c5a059] animate-pulse" />
+            <span>Закрытый Онлайн-Салон Королевских Пихт 2026</span>
+          </div>
+        )}
 
         {/* Hero Title with Gold Shimmer */}
         <h1 className="text-4xl sm:text-6xl lg:text-7xl font-bold text-[#f7f5f0] tracking-tight leading-[1.08] max-w-5xl mx-auto">

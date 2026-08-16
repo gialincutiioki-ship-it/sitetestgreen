@@ -54,7 +54,7 @@ export const DesignerConsultationModal: React.FC<DesignerConsultationModalProps>
                 Вызов Дизайнера на Дом
               </h3>
               <p className="text-xs text-[#c2cbbe] font-normal leading-relaxed">
-                Персональный флорист приедет к вам с тестерами живой хвои, образцами текстиля и декор-каталогом 2026.
+                Персональный дизайнер-декоратор приедет к вам с тестерами живой хвои, образцами текстиля и декор-каталогом 2026.
               </p>
             </div>
 

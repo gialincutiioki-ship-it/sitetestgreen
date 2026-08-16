@@ -221,7 +221,7 @@ export const ContactHubModal: React.FC<ContactHubModalProps> = ({
                       <ShieldCheck className="w-4 h-4" /> Защищенный зашифрованный канал WebRTC
                     </div>
                     <div>• Бесплатно по всему миру</div>
-                    <div>• Соединение за 3 секунды с дежурным флористом</div>
+                    <div>• Соединение за 3 секунды с дежурным консьержем</div>
                   </div>
 
                   <button
@@ -563,7 +563,7 @@ export const ContactHubModal: React.FC<ContactHubModalProps> = ({
                       }`}
                     >
                       <div className="text-[10px] opacity-60 mb-0.5 font-bold uppercase">
-                        {msg.sender === 'user' ? 'Вы' : 'Флорист-Декоратор'}
+                        {msg.sender === 'user' ? 'Вы' : 'Консьерж-Декоратор'}
                       </div>
                       <p>{msg.text}</p>
                       <span className="text-[9px] opacity-70 block text-right mt-1">

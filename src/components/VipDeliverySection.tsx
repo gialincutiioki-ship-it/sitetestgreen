@@ -176,7 +176,7 @@ export const VipDeliverySection: React.FC<VipDeliverySectionProps> = ({
                   Выезд Дизайнера на Дом
                 </h4>
                 <p className="text-xs text-[#c2cbbe] font-normal leading-relaxed">
-                  Не уверенны в выборе размера или цвета украшений? Наш главный флорист-декоратор приедет к вам с живыми ветками-образцами всех сортов и арома-тестерами хвои.
+                  Не уверены в выборе размера или цвета украшений? Наш главный дизайнер-декоратор приедет к вам с живыми ветками-образцами всех сортов и арома-тестерами хвои.
                 </p>
                 <ul className="text-xs text-[#e2d1a6] space-y-2 font-mono">
                   <li className="flex items-center gap-2">
@@ -195,7 +195,7 @@ export const VipDeliverySection: React.FC<VipDeliverySectionProps> = ({
                 onClick={onOpenDesignerConsultation}
                 className="w-full py-4 px-6 rounded-xl bg-gradient-to-r from-[#d4af37] via-[#e2d1a6] to-[#c5a059] text-[#08140e] font-semibold text-sm hover:brightness-105 transition-all shadow-xl shadow-[#c5a059]/15 text-center cursor-pointer"
               >
-                Вызвать Флориста с Образцами
+                Вызвать Дизайнера с Образцами
               </button>
             </div>
           </div>

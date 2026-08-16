@@ -27,7 +27,7 @@ import { Footer } from './components/Footer';
 
 const INITIAL_CONTACT_PHONES: ContactPhone[] = [
   { id: 'p1', number: '+7 (915) 176-17-16', label: 'Главный Отдел Заказов (24/7)', isPrimary: true },
-  { id: 'p2', number: '+7 (495) 888-00-99', label: 'VIP Консьерж & Флорист', isPrimary: false }
+  { id: 'p2', number: '+7 (495) 888-00-99', label: 'VIP Консьерж-Служба', isPrimary: false }
 ];
 
 export default function App() {
@@ -611,11 +611,9 @@ export default function App() {
       <Header
         cartCount={cart.reduce((a, b) => a + b.quantity, 0)}
         onOpenCart={() => setIsCartOpen(true)}
-        onOpenDesignerConsultation={() => setIsDesignerModalOpen(true)}
         onOpenAdmin={() => setIsAdminModalOpen(true)}
         primaryPhone={primaryContact.number}
         onOpenContactHub={() => setIsContactHubOpen(true)}
-        onOpenOpeningModal={() => setIsOpeningModalOpen(true)}
       />
 
       {/* Main Content */}
@@ -623,6 +621,7 @@ export default function App() {
         {/* Hero Section */}
         <Hero
           onOpenDesignerConsultation={() => setIsDesignerModalOpen(true)}
+          onOpenOpeningModal={() => setIsOpeningModalOpen(true)}
         />
 
         {/* Catalog */}
@@ -733,7 +732,6 @@ export default function App() {
         onClose={() => setIsOpeningModalOpen(false)}
         onOpenConsultation={() => setIsDesignerModalOpen(true)}
       />
-
 
     </div>
   );
