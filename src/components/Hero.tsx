@@ -1,5 +1,6 @@
 import React from 'react';
-import { Sparkles, ShieldCheck, ArrowRight, Ruler, Award, Truck } from 'lucide-react';
+import { Sparkles, ArrowRight, Ruler, Award, Truck, ShieldCheck } from 'lucide-react';
+import { RoyalAmbientBackground } from './RoyalAmbientBackground';
 
 interface HeroProps {
   onOpenDesignerConsultation: () => void;
@@ -7,22 +8,9 @@ interface HeroProps {
 
 export const Hero: React.FC<HeroProps> = ({ onOpenDesignerConsultation }) => {
   return (
-    <section className="relative min-h-[88vh] flex items-center justify-center bg-paper-dark text-[#f7f5f0] overflow-hidden pt-28 sm:pt-36 pb-20 border-b border-[#c5a059]/20">
-      {/* Background Image with Dark Emerald & Paper Overlay */}
-      <div className="absolute inset-0 z-0 overflow-hidden">
-        <img
-          src="https://images.unsplash.com/photo-1543589077-47d81606c1bf?auto=format&fit=crop&w=2000&q=90"
-          alt="Luxury Christmas Tree Background"
-          referrerPolicy="no-referrer"
-          className="w-full h-full object-cover filter brightness-[0.32] contrast-125 scale-105"
-        />
-        <div className="absolute inset-0 bg-gradient-to-t from-[#06110b] via-[#06110b]/80 to-transparent" />
-        
-        {/* Lightweight 2D Translucent Animated Diagonal Stripes Layer */}
-        <div className="bg-diagonal-stripes-animated opacity-80" />
-        
-        <div className="absolute inset-0 bg-paper-dark opacity-25 pointer-events-none" />
-      </div>
+    <section className="relative min-h-[92vh] flex items-center justify-center bg-[#05130a] text-[#f7f5f0] overflow-hidden pt-32 sm:pt-40 pb-20 border-b border-[#c5a059]/20">
+      {/* Imperial Ambient Background (Golden dust particles & deep emerald glow - No Video) */}
+      <RoyalAmbientBackground />
 
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10 text-center space-y-8">
         

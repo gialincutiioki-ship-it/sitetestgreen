@@ -1,5 +1,6 @@
 import React from 'react';
 import { Phone, MapPin, Mail, Sparkles, ShieldCheck, KeyRound } from 'lucide-react';
+import { BrandCoatOfArms } from './BrandCoatOfArms';
 
 interface FooterProps {
   onOpenAdmin?: () => void;
@@ -15,18 +16,21 @@ export const Footer: React.FC<FooterProps> = ({ onOpenAdmin }) => {
           {/* Col 1 Brand */}
           <div className="space-y-4">
             <div className="flex items-center gap-3">
-              <div className="w-8 h-8 rounded-full bg-gradient-to-br from-[#e2d1a6] via-[#c5a059] to-[#8c6d2d] flex items-center justify-center text-[#08140e] font-semibold text-sm">
-                ⚜
+              <BrandCoatOfArms size="custom" showTitle={false} className="w-12 h-12" />
+              <div>
+                <span className="font-semibold tracking-wider text-lg text-[#f7f5f0] uppercase block">
+                  Хвойный Двор
+                </span>
+                <span className="text-[10px] text-[#c5a059] tracking-widest uppercase">
+                  Императорский Салон
+                </span>
               </div>
-              <span className="font-semibold tracking-wider text-lg text-[#f7f5f0] uppercase">
-                Maison de Sapin
-              </span>
             </div>
             <p className="text-xs text-[#a3b1a8] font-normal leading-relaxed">
-              Эксклюзивный импортер королевских датских пихт Нордмана, баварских голубых елей и альпийских хвойных деревьев высшей категории.
+              Эксклюзивный импортер королевских датских пихт Нордмана, баварских голубых елей и премиальных хвойных деревьев высшей категории.
             </p>
             <div className="text-[10px] text-[#c5a059] font-mono">
-              Официальный поставщик VIP-резиденций с 1898 года.
+              Официальный поставщик VIP-резиденций и загородных поместий.
             </div>
           </div>
 

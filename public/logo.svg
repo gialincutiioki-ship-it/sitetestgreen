@@ -1,0 +1,233 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="1200" height="1200" viewBox="0 0 1200 1200" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <!-- Metallic Gold Gradients -->
+    <linearGradient id="regalGoldLight" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#fffde6"/>
+      <stop offset="25%" stop-color="#fae4a6"/>
+      <stop offset="50%" stop-color="#e4ba57"/>
+      <stop offset="75%" stop-color="#c89836"/>
+      <stop offset="100%" stop-color="#8b6119"/>
+    </linearGradient>
+
+    <linearGradient id="regalGoldDark" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#fae4a6"/>
+      <stop offset="50%" stop-color="#c89836"/>
+      <stop offset="100%" stop-color="#5f410f"/>
+    </linearGradient>
+
+    <!-- Emerald Leaf Foliage Gradients -->
+    <linearGradient id="emeraldLeaf" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#2e704a"/>
+      <stop offset="40%" stop-color="#1d5032"/>
+      <stop offset="75%" stop-color="#0e321d"/>
+      <stop offset="100%" stop-color="#06180e"/>
+    </linearGradient>
+
+    <linearGradient id="creamIvory" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#ffffff"/>
+      <stop offset="50%" stop-color="#f3edd8"/>
+      <stop offset="100%" stop-color="#d8ceb3"/>
+    </linearGradient>
+
+    <linearGradient id="steelHelmet" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#426150"/>
+      <stop offset="30%" stop-color="#85a593"/>
+      <stop offset="50%" stop-color="#f7faf8"/>
+      <stop offset="70%" stop-color="#85a593"/>
+      <stop offset="100%" stop-color="#233f30"/>
+    </linearGradient>
+
+    <radialGradient id="rubyGem" cx="35%" cy="35%" r="65%">
+      <stop offset="0%" stop-color="#55f299"/>
+      <stop offset="40%" stop-color="#16a34a"/>
+      <stop offset="80%" stop-color="#064e22"/>
+      <stop offset="100%" stop-color="#021d0c"/>
+    </radialGradient>
+
+    <filter id="crestShadow" x="-10%" y="-10%" width="120%" height="120%">
+      <feDropShadow dx="0" dy="8" stdDeviation="12" flood-color="#000000" flood-opacity="0.6"/>
+    </filter>
+  </defs>
+
+  <g id="heraldicEmblem" filter="url(#crestShadow)">
+    
+    <!-- 1. BAROQUE ACANTHUS FLOURISHES / MANTLING (Left & Right) -->
+    <!-- Left Green & Cream Acanthus Leaves -->
+    <path d="M480 430 C380 340 260 360 210 430 C160 500 180 620 270 660 C320 680 370 660 410 630 C370 680 330 730 250 730 C180 730 130 650 140 560 C150 450 240 370 330 350 C390 330 450 350 490 400 Z" fill="url(#emeraldLeaf)" stroke="#11291b" stroke-width="4"/>
+    <path d="M440 450 C360 380 280 400 240 460 C200 520 220 600 280 620 C250 560 270 480 340 450 Z" fill="url(#creamIvory)" stroke="#a39575" stroke-width="2"/>
+    
+    <!-- Left Outer Golden Scrolls -->
+    <path d="M260 420 C180 440 120 520 130 600 C140 680 200 750 280 750 C340 750 390 710 410 670 C360 700 300 710 250 680 C200 650 180 580 190 520 C200 460 240 430 260 420 Z" fill="url(#regalGoldLight)" stroke="#5f410f" stroke-width="4"/>
+
+    <!-- Right Green & Gold Acanthus Leaves -->
+    <path d="M720 430 C820 340 940 360 990 430 C1040 500 1020 620 930 660 C880 680 830 660 790 630 C830 680 870 730 950 730 C1020 730 1070 650 1060 560 C1050 450 960 370 870 350 C810 330 750 350 710 400 Z" fill="url(#emeraldLeaf)" stroke="#11291b" stroke-width="4"/>
+    <path d="M760 450 C840 380 920 400 960 460 C1000 520 980 600 920 620 C950 560 930 480 860 450 Z" fill="url(#regalGoldLight)" stroke="#5f410f" stroke-width="2"/>
+
+    <!-- Right Outer Golden Flourish Horns -->
+    <path d="M940 420 C1020 440 1080 520 1070 600 C1060 680 1000 750 920 750 C860 750 810 710 790 670 C840 700 900 710 950 680 C1000 650 1020 580 1010 520 C1000 460 960 430 940 420 Z" fill="url(#regalGoldDark)" stroke="#5f410f" stroke-width="4"/>
+
+    <!-- 2. CENTRAL TOP: THE IMPERIAL GOLDEN CHRISTMAS TREE WITH FIR CONES -->
+    <g id="goldenTreeCrest">
+      <!-- Trunk / Stem -->
+      <path d="M590 320 L610 320 L606 350 L594 350 Z" fill="url(#regalGoldDark)" stroke="#5f410f" stroke-width="2"/>
+      <!-- Tier 4 Base -->
+      <path d="M600 170 L540 240 L565 242 L500 300 L535 303 L470 345 L555 345 L525 380 L675 380 L645 345 L730 345 L665 303 L700 300 L635 242 L660 240 Z" 
+            fill="url(#regalGoldLight)" stroke="#5f410f" stroke-width="4" stroke-linejoin="round"/>
+      <!-- Tree Details / Cones -->
+      <!-- Tier Ridges -->
+      <path d="M600 175 L600 375 M570 240 Q600 255 630 240 M530 300 Q600 320 670 300 M500 345 Q600 370 700 345" 
+            stroke="#5f410f" stroke-width="3" fill="none"/>
+      <!-- Gold Cones hanging -->
+      <ellipse cx="520" cy="325" rx="9" ry="16" fill="url(#regalGoldDark)" stroke="#3d2806" stroke-width="2" transform="rotate(15 520 325)"/>
+      <ellipse cx="680" cy="325" rx="9" ry="16" fill="url(#regalGoldDark)" stroke="#3d2806" stroke-width="2" transform="rotate(-15 680 325)"/>
+      <ellipse cx="555" cy="270" rx="8" ry="13" fill="url(#regalGoldDark)" stroke="#3d2806" stroke-width="2" transform="rotate(12 555 270)"/>
+      <ellipse cx="645" cy="270" rx="8" ry="13" fill="url(#regalGoldDark)" stroke="#3d2806" stroke-width="2" transform="rotate(-12 645 270)"/>
+      <ellipse cx="575" cy="215" rx="7" ry="11" fill="url(#regalGoldDark)" stroke="#3d2806" stroke-width="2" transform="rotate(8 575 215)"/>
+      <ellipse cx="625" cy="215" rx="7" ry="11" fill="url(#regalGoldDark)" stroke="#3d2806" stroke-width="2" transform="rotate(-8 625 215)"/>
+    </g>
+
+    <!-- 3. ROYAL CROWN & KNIGHT'S HELMET WITH VISOR -->
+    <g id="royalHelmet">
+      <!-- Crown -->
+      <path d="M510 395 L515 365 L540 380 L565 350 L600 380 L635 350 L660 380 L685 365 L690 395 Z" 
+            fill="url(#regalGoldLight)" stroke="#5f410f" stroke-width="4"/>
+      <!-- Crown Jewels -->
+      <circle cx="530" cy="385" r="5" fill="#16a34a" stroke="#064e22" stroke-width="1.5"/>
+      <circle cx="565" cy="383" r="6" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.5"/>
+      <circle cx="600" cy="382" r="7" fill="url(#rubyGem)" stroke="#064e22" stroke-width="2"/>
+      <circle cx="635" cy="383" r="6" fill="#dc2626" stroke="#7f1d1d" stroke-width="1.5"/>
+      <circle cx="670" cy="385" r="5" fill="#16a34a" stroke="#064e22" stroke-width="1.5"/>
+
+      <!-- Helmet Dome -->
+      <path d="M510 405 C510 405 530 385 600 385 C670 385 690 405 690 405 C705 445 700 500 680 535 C645 595 555 595 520 535 C500 500 495 445 510 405 Z" 
+            fill="url(#steelHelmet)" stroke="#1d3828" stroke-width="4"/>
+
+      <!-- Visor Grate Bars (Vertical Gold & Green Stripes) -->
+      <path d="M530 435 C530 420 670 420 670 435 C670 470 655 495 600 500 C545 495 530 470 530 435 Z" 
+            fill="#122b1c" stroke="url(#regalGoldLight)" stroke-width="5"/>
+      
+      <!-- Visor Vertical Slits -->
+      <line x1="550" y1="435" x2="555" y2="485" stroke="url(#regalGoldLight)" stroke-width="6" stroke-linecap="round"/>
+      <line x1="570" y1="432" x2="575" y2="492" stroke="url(#regalGoldLight)" stroke-width="6" stroke-linecap="round"/>
+      <line x1="600" y1="430" x2="600" y2="496" stroke="url(#regalGoldLight)" stroke-width="7" stroke-linecap="round"/>
+      <line x1="630" y1="432" x2="625" y2="492" stroke="url(#regalGoldLight)" stroke-width="6" stroke-linecap="round"/>
+      <line x1="650" y1="435" x2="645" y2="485" stroke="url(#regalGoldLight)" stroke-width="6" stroke-linecap="round"/>
+
+      <!-- Gorget / Pearl Necklace & Emerald Medallion -->
+      <path d="M540 520 Q600 550 660 520" stroke="#d8ceb3" stroke-width="8" stroke-dasharray="2 12" stroke-linecap="round" fill="none"/>
+      <ellipse cx="600" cy="542" rx="14" ry="18" fill="url(#rubyGem)" stroke="url(#regalGoldLight)" stroke-width="4"/>
+    </g>
+
+    <!-- 4. MAIN HERALDIC SHIELD -->
+    <g id="heraldicShield">
+      <!-- Outer Golden Shield Rim with Pearl Studs -->
+      <path d="M410 575 C450 565 550 560 600 585 C650 560 750 565 790 575 C800 660 805 770 770 860 C730 960 600 1020 600 1020 C600 1020 470 960 430 860 C395 770 400 660 410 575 Z" 
+            fill="#0d140f" stroke="url(#regalGoldLight)" stroke-width="12" stroke-linejoin="round"/>
+
+      <!-- Shield Inner Pearl Studs -->
+      <path d="M425 585 C460 578 550 575 600 595 C650 575 740 578 775 585 C785 660 788 760 755 845 C720 935 600 995 600 995 C600 995 480 935 445 845 C412 760 415 660 425 585 Z" 
+            fill="none" stroke="#ffffff" stroke-width="4" stroke-dasharray="3 14" stroke-linecap="round" opacity="0.85"/>
+
+      <!-- Shield Divider Cross -->
+      <!-- Quarter 1 (Top Left: Black with White Stag & Gold Fir) -->
+      <path d="M425 585 L600 595 L600 780 L418 780 C416 710 419 645 425 585 Z" fill="#111613"/>
+      <!-- Quarter 2 (Top Right: Black with Gold Fir & White Stag) -->
+      <path d="M600 595 L775 585 C781 645 784 710 782 780 L600 780 Z" fill="#111613"/>
+      <!-- Quarter 3 (Bottom Left: White Silver with Crowned Fir Tree) -->
+      <path d="M418 780 L600 780 L600 995 C600 995 480 935 445 845 C430 805 423 788 418 780 Z" fill="url(#creamIvory)"/>
+      <!-- Quarter 4 (Bottom Right: Black with Standing Bear & Pine Sprig) -->
+      <path d="M600 780 L782 780 C777 788 770 805 755 845 C720 935 600 995 600 995 Z" fill="#111613"/>
+
+      <!-- Quarter Divider Lines -->
+      <line x1="600" y1="585" x2="600" y2="995" stroke="url(#regalGoldLight)" stroke-width="6"/>
+      <line x1="418" y1="780" x2="782" y2="780" stroke="url(#regalGoldLight)" stroke-width="6"/>
+
+      <!-- DETAILS INSIDE SHIELD: -->
+      <!-- Center Tree of Top Half (Gold Fir) -->
+      <g id="shieldTopCenterTree">
+        <path d="M600 615 L575 660 L585 662 L565 705 L578 707 L555 755 L645 755 L622 707 L635 705 L615 662 L625 660 Z" 
+              fill="url(#regalGoldLight)" stroke="#5f410f" stroke-width="3" stroke-linejoin="round"/>
+        <line x1="600" y1="615" x2="600" y2="770" stroke="#5f410f" stroke-width="3"/>
+      </g>
+
+      <!-- Left White Stag (Top-Left) -->
+      <g id="leftStag" transform="translate(440, 620) scale(0.75)">
+        <!-- Antlers -->
+        <path d="M65 40 C65 20 50 10 40 5 M55 22 C45 20 35 25 30 20 M60 15 C55 5 45 0 35 0" stroke="#f3edd8" stroke-width="3" stroke-linecap="round" fill="none"/>
+        <!-- Body & Legs -->
+        <path d="M65 40 C75 42 85 50 85 65 C85 80 75 95 60 95 C45 95 35 85 30 75 C25 60 40 45 60 42 Z" fill="#ffffff" stroke="#222" stroke-width="1.5"/>
+        <!-- Head & Neck -->
+        <path d="M65 40 L70 30 C72 25 76 25 80 30 L82 35 L75 45 Z" fill="#ffffff" stroke="#222" stroke-width="1.5"/>
+        <!-- Legs -->
+        <path d="M38 85 L35 125 M48 88 L50 125 M70 85 L75 125 M78 85 L85 122" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"/>
+      </g>
+
+      <!-- Right White Stag (Top-Right) -->
+      <g id="rightStag" transform="translate(760, 620) scale(-0.75, 0.75)">
+        <!-- Antlers -->
+        <path d="M65 40 C65 20 50 10 40 5 M55 22 C45 20 35 25 30 20 M60 15 C55 5 45 0 35 0" stroke="#f3edd8" stroke-width="3" stroke-linecap="round" fill="none"/>
+        <!-- Body & Legs -->
+        <path d="M65 40 C75 42 85 50 85 65 C85 80 75 95 60 95 C45 95 35 85 30 75 C25 60 40 45 60 42 Z" fill="#ffffff" stroke="#222" stroke-width="1.5"/>
+        <!-- Head & Neck -->
+        <path d="M65 40 L70 30 C72 25 76 25 80 30 L82 35 L75 45 Z" fill="#ffffff" stroke="#222" stroke-width="1.5"/>
+        <!-- Legs -->
+        <path d="M38 85 L35 125 M48 88 L50 125 M70 85 L75 125 M78 85 L85 122" stroke="#ffffff" stroke-width="3.5" stroke-linecap="round"/>
+      </g>
+
+      <!-- Quarter 3: Crowned Silver Fir Tree (Bottom-Left) -->
+      <g id="crownedSilverTree">
+        <!-- Crown over tree -->
+        <path d="M490 805 L495 790 L507 800 L520 785 L533 800 L545 790 L550 805 Z" fill="url(#regalGoldLight)" stroke="#5f410f" stroke-width="2"/>
+        <!-- Engraved Fir Tree -->
+        <path d="M520 810 L495 850 L505 852 L480 895 L495 898 L465 945 L575 945 L545 898 L560 895 L535 852 L545 850 Z" 
+              fill="#152019" stroke="#111" stroke-width="3" stroke-linejoin="round"/>
+        <!-- Woodcut Horizontal Needles Texture -->
+        <path d="M520 815 L520 950 M485 945 L555 945 M490 920 L550 920 M500 885 L540 885 M508 855 L532 855" 
+              stroke="#ffffff" stroke-width="2.5" stroke-linecap="round"/>
+      </g>
+
+      <!-- Quarter 4: Rampant Golden Bear with Pine Sprig (Bottom-Right) -->
+      <g id="rampantBear" transform="translate(640, 790) scale(0.95)">
+        <!-- Pine Sprig in Paw -->
+        <path d="M25 50 L10 25 M10 25 L5 15 M10 25 L18 15 M10 25 L3 28 M10 25 L16 32 M10 25 L10 10" stroke="#ffffff" stroke-width="3" stroke-linecap="round"/>
+        <!-- Bear Body & Fur -->
+        <path d="M45 45 C45 35 55 25 65 25 C75 25 80 32 80 40 C85 45 90 55 85 70 C88 80 92 100 85 120 C82 125 70 128 65 120 C60 115 58 100 55 95 C50 105 45 125 35 125 C28 125 30 110 35 95 C30 85 25 70 30 55 C35 48 40 46 45 45 Z" 
+              fill="url(#regalGoldLight)" stroke="#5f410f" stroke-width="3"/>
+        <!-- Bear Ears & Snout -->
+        <circle cx="75" cy="26" r="4" fill="#5f410f"/>
+        <ellipse cx="62" cy="35" rx="5" ry="4" fill="#3d2806"/>
+        <!-- Claws -->
+        <path d="M68 122 L72 128 M73 121 L77 127 M33 125 L30 131 M37 125 L35 131" stroke="#ffffff" stroke-width="2" stroke-linecap="round"/>
+      </g>
+    </g>
+
+    <!-- 5. GRAND BOTTOM BANNER / SCROLL WITH 'ХВОЙНЫЙ ДВОР' -->
+    <g id="mottoScroll">
+      <!-- Ribbon Back Folds -->
+      <path d="M310 1040 L370 995 L370 1055 Z" fill="#5f410f" stroke="#3d2806" stroke-width="3"/>
+      <path d="M890 1040 L830 995 L830 1055 Z" fill="#5f410f" stroke="#3d2806" stroke-width="3"/>
+
+      <!-- Ribbon Fishtail Ends -->
+      <path d="M360 1050 L270 1050 L305 1080 L260 1110 L370 1100 Z" fill="url(#regalGoldDark)" stroke="#3d2806" stroke-width="3"/>
+      <path d="M840 1050 L930 1050 L895 1080 L940 1110 L830 1100 Z" fill="url(#regalGoldDark)" stroke="#3d2806" stroke-width="3"/>
+
+      <!-- Main Curved Ribbon Body -->
+      <path d="M340 1035 Q600 1105 860 1035 L870 1090 Q600 1165 330 1090 Z" 
+            fill="url(#regalGoldLight)" stroke="#3d2806" stroke-width="4" stroke-linejoin="round"/>
+
+      <!-- Top and bottom ribbon accent lines -->
+      <path d="M345 1045 Q600 1115 855 1045" stroke="#fffde6" stroke-width="2" fill="none"/>
+      <path d="M338 1082 Q600 1157 862 1082" stroke="#5f410f" stroke-width="2" fill="none"/>
+
+      <!-- Ribbon Text 'ХВОЙНЫЙ ДВОР' -->
+      <path id="textCurve" d="M350 1092 Q600 1152 850 1092" fill="none"/>
+      <text font-family="'Cinzel', 'Playfair Display', serif" font-size="46" font-weight="900" fill="#1c2d20" letter-spacing="6">
+        <textPath href="#textCurve" startOffset="50%" text-anchor="middle">
+          ХВОЙНЫЙ ДВОР
+        </textPath>
+      </text>
+    </g>
+
+  </g>
+</svg>

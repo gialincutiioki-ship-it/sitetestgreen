@@ -1,6 +1,7 @@
 import React, { useState, useEffect } from 'react';
 import { motion, AnimatePresence } from 'motion/react';
 import { Sparkles, Calendar, Clock, X, ArrowRight, ShieldCheck, Gift } from 'lucide-react';
+import { BrandCoatOfArms } from './BrandCoatOfArms';
 
 interface OpeningRibbonModalProps {
   isOpen: boolean;
@@ -81,8 +82,13 @@ export const OpeningRibbonModal: React.FC<OpeningRibbonModalProps> = ({
             <div className="absolute bottom-2 right-2 text-[#d4af37]/60 text-xs font-serif select-none pointer-events-none">⚜</div>
 
             {/* MAIN RED VELVET RIBBON HEADER */}
-            <div className="relative pt-6 pb-4 px-4 overflow-hidden bg-gradient-to-b from-[#0a2014] to-[#07170e] text-center border-b border-[#c5a059]/20">
+            <div className="relative pt-5 pb-4 px-4 overflow-hidden bg-gradient-to-b from-[#0a2014] to-[#07170e] text-center border-b border-[#c5a059]/20">
               
+              {/* Heraldic Coat of Arms */}
+              <div className="flex justify-center mb-1">
+                <BrandCoatOfArms size="custom" showTitle={false} className="w-20 h-20 sm:w-24 sm:h-24" />
+              </div>
+
               {/* Grand Red Ribbon Graphic */}
               <div className="relative max-w-lg mx-auto mb-2">
                 {/* Red Ribbon Back Tails */}
