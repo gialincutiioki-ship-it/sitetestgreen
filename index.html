@@ -8,7 +8,45 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700;900&family=Cormorant+Garamond:ital,wght@0,600;0,700;1,400&family=Great+Vibes&family=Marck+Script&family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&display=swap" rel="stylesheet">
   </head>
-  <body>
+  <body style="margin:0;background:#05130a;color:#f7f5f0;font-family:system-ui,-apple-system,sans-serif;">
+    <!-- Instant First-Paint Opening Red Ribbon Preloader -->
+    <div id="initial-opening-loader" style="position:fixed;inset:0;z-index:99999;background:#05130a;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:20px;text-align:center;transition:opacity 0.6s ease, visibility 0.6s ease;">
+      <!-- Subtle luxury background glow -->
+      <div style="position:absolute;inset:0;background:radial-gradient(circle at 50% 40%, rgba(32,82,53,0.5) 0%, rgba(5,19,10,0.95) 75%);pointer-events:none;"></div>
+      
+      <div style="position:relative;z-index:10;max-width:560px;width:100%;">
+        <!-- Emblem -->
+        <div style="color:#d4af37;font-size:24px;margin-bottom:12px;letter-spacing:2px;">⚜ ❦ ⚜</div>
+        
+        <!-- Red Velvet Silk Ribbon -->
+        <div style="position:relative;margin:0 auto 16px;padding:16px 24px;border-radius:10px;background:linear-gradient(90deg, #991b1b 0%, #dc2626 50%, #991b1b 100%);border-top:2px solid #fdf0cd;border-bottom:2px solid #fdf0cd;box-shadow:0 10px 40px rgba(220,38,38,0.5), 0 0 30px rgba(212,175,55,0.3);">
+          <!-- Top/Bottom dashed stitch -->
+          <div style="position:absolute;top:3px;left:8px;right:8px;border-top:1px dashed rgba(254,240,138,0.7);"></div>
+          <div style="position:absolute;bottom:3px;left:8px;right:8px;border-bottom:1px dashed rgba(254,240,138,0.7);"></div>
+          
+          <div style="color:#fef08a;font-size:11px;font-weight:700;letter-spacing:3px;text-transform:uppercase;margin-bottom:4px;">СЕЗОН 2026 • ИМПЕРАТОРСКАЯ КОЛЛЕКЦИЯ</div>
+          <div style="color:#ffffff;font-size:26px;font-weight:900;letter-spacing:2px;text-transform:uppercase;text-shadow:0 2px 8px rgba(0,0,0,0.8);">ОТКРЫТИЕ В НОЯБРЕ</div>
+        </div>
+
+        <div style="font-size:15px;color:#e2d1a6;font-style:italic;margin-bottom:20px;letter-spacing:0.5px;">
+          Салон «Хвойный Двор» • Датские Ели Высшей Селекции
+        </div>
+
+        <!-- Fast loader line -->
+        <div style="width:160px;height:3px;background:rgba(197,160,89,0.25);border-radius:3px;margin:0 auto 12px;overflow:hidden;position:relative;">
+          <div style="position:absolute;top:0;left:0;bottom:0;width:50%;background:linear-gradient(90deg, #c5a059, #fdf0cd);animation:initialLoadAnim 1.2s infinite ease-in-out;border-radius:3px;"></div>
+        </div>
+        <div style="color:#a3b1a8;font-size:11px;letter-spacing:1.5px;text-transform:uppercase;">Загрузка Салона...</div>
+      </div>
+      <style>
+        @keyframes initialLoadAnim {
+          0% { left: -50%; width: 30%; }
+          50% { left: 30%; width: 60%; }
+          100% { left: 100%; width: 30%; }
+        }
+      </style>
+    </div>
+
     <div id="root"></div>
     <script type="module" src="/src/main.tsx"></script>
   </body>

@@ -1,5 +1,5 @@
 import React, { useState } from 'react';
-import { ChristmasTree, HeightOption, ServicePrices, HandcraftedOrnament, ContactPhone, ChatMessage } from '../types';
+import { ChristmasTree, HeightOption, ServicePrices, HandcraftedOrnament, ContactPhone, ChatMessage, ChatSession, QuickReply } from '../types';
 import {
   X,
   Lock,

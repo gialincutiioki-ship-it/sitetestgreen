@@ -20,6 +20,7 @@ import { CartDrawer } from './components/CartDrawer';
 import { CheckoutModal } from './components/CheckoutModal';
 import { AdminModal } from './components/AdminModal';
 import { ContactHubModal } from './components/ContactHubModal';
+import { OpeningRibbonModal } from './components/OpeningRibbonModal';
 import { FloatingPhoneWidget } from './components/FloatingPhoneWidget';
 import { FloatingCartWidget } from './components/FloatingCartWidget';
 import { Footer } from './components/Footer';
@@ -433,6 +434,7 @@ export default function App() {
 
   const [selectedTreeForModal, setSelectedTreeForModal] = useState<ChristmasTree | null>(null);
   const [isDesignerModalOpen, setIsDesignerModalOpen] = useState(false);
+  const [isOpeningModalOpen, setIsOpeningModalOpen] = useState(true);
   const [isCartOpen, setIsCartOpen] = useState(false);
   const [isCheckoutOpen, setIsCheckoutOpen] = useState(false);
 
@@ -613,6 +615,7 @@ export default function App() {
         onOpenAdmin={() => setIsAdminModalOpen(true)}
         primaryPhone={primaryContact.number}
         onOpenContactHub={() => setIsContactHubOpen(true)}
+        onOpenOpeningModal={() => setIsOpeningModalOpen(true)}
       />
 
       {/* Main Content */}
@@ -723,6 +726,12 @@ export default function App() {
         onMarkSessionRead={handleMarkSessionRead}
         quickReplies={quickReplies}
         onSaveQuickReplies={handleSaveQuickReplies}
+      />
+
+      <OpeningRibbonModal
+        isOpen={isOpeningModalOpen}
+        onClose={() => setIsOpeningModalOpen(false)}
+        onOpenConsultation={() => setIsDesignerModalOpen(true)}
       />
 
 

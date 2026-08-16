@@ -8,6 +8,7 @@ interface HeaderProps {
   onOpenAdmin: () => void;
   primaryPhone?: string;
   onOpenContactHub?: () => void;
+  onOpenOpeningModal?: () => void;
 }
 
 export const Header: React.FC<HeaderProps> = ({
@@ -16,7 +17,8 @@ export const Header: React.FC<HeaderProps> = ({
   onOpenDesignerConsultation,
   onOpenAdmin,
   primaryPhone = '+7 (915) 176-17-16',
-  onOpenContactHub
+  onOpenContactHub,
+  onOpenOpeningModal
 }) => {
   return (
     <header className="sticky top-0 z-50 bg-[#05130a]/95 backdrop-blur-2xl border-b border-[#c5a059]/40 text-[#f7f5f0] shadow-[0_12px_40px_rgba(0,0,0,0.85)] transition-all overflow-hidden relative font-sans">
@@ -42,7 +44,17 @@ export const Header: React.FC<HeaderProps> = ({
       <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 py-2.5 sm:py-3 flex items-center justify-between relative z-10">
         
         {/* LEFT NAV LINKS (Apple Clean Style) */}
-        <nav className="hidden md:flex items-center gap-4 lg:gap-6 text-[13px] font-medium tracking-tight text-[#e2d1a6]">
+        <nav className="hidden md:flex items-center gap-3 lg:gap-4 text-[13px] font-medium tracking-tight text-[#e2d1a6]">
+          {onOpenOpeningModal && (
+            <button
+              onClick={onOpenOpeningModal}
+              className="py-1 px-3 rounded-full bg-gradient-to-r from-rose-950 via-rose-900 to-rose-950 border border-rose-500/50 text-[#fff] text-[12px] font-bold flex items-center gap-1.5 shadow-[0_2px_10px_rgba(225,29,72,0.3)] hover:brightness-110 transition-all cursor-pointer"
+              title="Информация об открытии сезона и скидках на предзаказ"
+            >
+              <span className="w-2 h-2 rounded-full bg-rose-400 animate-ping" />
+              <span>Открытие в ноябре</span>
+            </button>
+          )}
           <a href="#catalog" className="hover:text-[#fff8e3] transition-colors py-1.5 px-3 rounded-full hover:bg-[#0e2418]/80 border border-transparent hover:border-[#c5a059]/30 flex items-center gap-1.5">
             <span className="text-[#d4af37]">❦</span> Каталог Елей
           </a>
